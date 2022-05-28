@@ -18,4 +18,4 @@ create docker image with tag <username>/<application-name>:<version>
 ```
 push image to docker hub. so can use it while deploying or can use local image too.
 
-now will move to deployment of application
+[now will move to deployment of application](https://github.com/Akavakon72/springboot-minikube-deployment/wiki/Deploy-spring-boot-on-minikube)
